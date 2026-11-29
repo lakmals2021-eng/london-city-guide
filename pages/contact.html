@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London City Guide - Contact</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Contact</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="favourites.html">Favourites (<span id="fav-count">0</span>)</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Send us a message</h2>
+
+        <form id="contact-form">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name">
+            <p class="error" id="name-error"></p>
+
+            <label for="email">Your email</label>
+            <input type="text" id="email" name="email">
+            <p class="error" id="email-error"></p>
+
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <p class="error" id="message-error"></p>
+
+            <button type="submit" class="fav-btn">Send</button>
+            <p id="form-success"></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>London City Guide 2026</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

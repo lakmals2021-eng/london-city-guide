@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>London City Guide - Attractions</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Attractions</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="favourites.html">Favourites (<span id="fav-count">0</span>)</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Places to visit in London</h2>
+
+        <div class="filter-bar">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="landmark">Landmarks</button>
+            <button class="filter-btn" data-filter="museum">Museums</button>
+            <button class="filter-btn" data-filter="park">Parks</button>
+        </div>
+
+        <label for="search-box">Search:</label>
+        <input type="text" id="search-box" placeholder="Type a place name...">
+
+        <section class="attractions-list">
+            <article class="card" data-category="landmark">
+                <h3>Big Ben</h3>
+                <img src="../media/bigben.jpg" alt="Big Ben clock tower next to the River Thames">
+                <p>The famous clock tower next to the Houses of Parliament.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+
+            <article class="card" data-category="landmark">
+                <h3>Tower Bridge</h3>
+                <img src="../media/towerbridge.jpg" alt="Tower Bridge over the River Thames in London at night">
+                <p>A famous bridge over the River Thames with a glass walkway.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+
+            <article class="card" data-category="museum">
+                <h3>British Museum</h3>
+                <img src="../media/britishmuseum.jpg" alt="The front of the British Museum in London">
+                <p>A huge free museum with art and history from all over the world.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+
+            <article class="card" data-category="park">
+                <h3>Hyde Park</h3>
+                <img src="../media/hydepark.jpg" alt="Trees and a path in Hyde Park, London">
+                <p>A big green park in central London for walking and relaxing.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+
+            <article class="card" data-category="landmark">
+                <h3>London Eye</h3>
+                <img src="../media/londoneye.jpg" alt="The London Eye big wheel beside the River Thames">
+                <p>A giant wheel with great views over the whole city.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+
+            <article class="card" data-category="museum">
+                <h3>Natural History Museum</h3>
+                <img src="../media/naturalhistory.jpg" alt="Blue whale skeleton hanging in the Natural History Museum">
+                <p>A free museum with dinosaur skeletons and amazing animals.</p>
+                <button class="fav-btn">Add to favourites</button>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>London City Guide 2026</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
