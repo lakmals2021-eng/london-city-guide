@@ -141,3 +141,31 @@ input:focus, textarea:focus {
         width: calc(50% - 10px);
     }
 }
+
+.burger {
+    display: none;
+    background: none;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 699px) {
+    .burger {
+        display: inline-block;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    header nav.open {
+        display: flex;
+    }
+}

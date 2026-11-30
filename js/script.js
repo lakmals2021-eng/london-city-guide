@@ -189,3 +189,20 @@ if (contactForm) {
 // ---------- Run when the page opens ----------
 updateCount();
 showFavourites();
+
+
+// ---------- Burger menu (phones) ----------
+const mainNav = document.querySelector("header nav");
+
+if (mainNav) {
+    const burger = document.createElement("button");
+    burger.className = "burger";
+    burger.textContent = "\u2630 Menu";
+    burger.setAttribute("aria-expanded", "false");
+    mainNav.before(burger);
+
+    burger.addEventListener("click", function () {
+        const isOpen = mainNav.classList.toggle("open");
+        burger.setAttribute("aria-expanded", isOpen);
+    });
+}
