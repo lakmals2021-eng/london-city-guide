@@ -15,6 +15,8 @@ A responsive City Guide website for London. Built with HTML, CSS and JavaScript 
 - Search attractions by name
 - Add and remove favourites (saved in the browser with localStorage) with a live count in the menu
 - Contact form checks with error and success messages (JavaScript DOM)
+- Burger menu on phones (opens and closes with JavaScript)
+- Colourful Home page with a picture banner, topic boxes, fun facts and a big picture section
 
 ## How to run
 Open the folder in VS Code and use Live Server on `pages/index.html`.
@@ -31,7 +33,7 @@ Open the folder in VS Code and use Live Server on `pages/index.html`.
 - Fix: I made the pictures smaller. Performance score became 82.
 
 ## Pictures
-Pictures were downloaded from free image sites.
+Some pictures are AI-generated and some were downloaded from free image sites such as Pexels.
 
 ## AI help
 I used Claude (an AI helper) for guidance and code examples. I tested the website and learned how the code works.
