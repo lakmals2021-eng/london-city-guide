@@ -28,7 +28,7 @@ nav a:hover {
 
 main {
     padding: 20px;
-    max-width: 900px;
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -168,4 +168,177 @@ input:focus, textarea:focus {
     header nav.open {
         display: flex;
     }
+}
+
+.hero {
+    background-image: linear-gradient(rgba(26, 42, 79, 0.65), rgba(26, 42, 79, 0.65)), url("../media/bigben.jpg");
+    background-size: cover;
+    background-position: center 40%;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+    border-radius: 8px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: white;
+    color: #1a2a4f;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background-color: #dfe5f5;
+}
+
+.topics {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.topic {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 25px 20px;
+    border-radius: 8px;
+}
+
+.topic h3 {
+    margin-top: 0;
+}
+
+.topic p {
+    margin-bottom: 0;
+}
+
+.topic:hover {
+    opacity: 0.9;
+}
+
+.topic-blue {
+    background-color: #2563eb;
+}
+
+.topic-orange {
+    background-color: #ea580c;
+}
+
+.topic-green {
+    background-color: #16a34a;
+}
+
+@media (min-width: 700px) {
+    .topics {
+        flex-direction: row;
+    }
+
+    .topic {
+        flex: 1;
+    }
+}
+
+.facts {
+    background-color: #1a2a4f;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.facts h2 {
+    margin-top: 0;
+}
+
+.facts-row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fact strong {
+    display: block;
+    font-size: 2rem;
+    color: #fbbf24;
+}
+
+@media (min-width: 700px) {
+    .facts-row {
+        flex-direction: row;
+    }
+
+    .fact {
+        flex: 1;
+    }
+}
+
+.big-picture {
+    position: relative;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.big-picture img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.big-picture-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    background-color: rgba(26, 42, 79, 0.45);
+}
+
+.big-picture-text h2 {
+    margin: 0 0 8px;
+}
+
+.big-picture-text p {
+    margin: 0;
+}
+
+.home {
+    max-width: none;
+    padding: 0;
+}
+
+.home .hero,
+.home .facts,
+.home .big-picture {
+    border-radius: 0;
+    margin-top: 0;
+}
+
+.home .topics {
+    margin-top: 0;
+    padding: 20px;
+}
+
+.home .facts {
+    padding: 40px 20px;
+}
+
+.home .big-picture img {
+    height: 420px;
 }
